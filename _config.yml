@@ -1,0 +1,3 @@
+# Lanyon also loads these for any site that uses this plugin.
+plugins:
+  - https://github.com/lanyonssg/heading-ids.git
